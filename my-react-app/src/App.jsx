@@ -5,7 +5,7 @@ function App() {
   const [message, setMessage] = useState("Loading...");
 
   useEffect(() => {
-    fetch("https://new-askmynotes-2.onrender.com/",{
+    fetch("https://new-askmynotes-2.onrender.com/ask",{
       .then((response) => response.json())
       .then((data) => {
         setMessage(data.message);
